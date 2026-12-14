@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="710" viewBox="0 0 330 710" lang="ja"><title>週間予定表｜月曜から日曜</title><desc>月曜 18:00–19:00 数学 個別指導、19:00–21:00 数学 演習。火曜 18:00–20:00 英語 演習。水曜 通塾なし。木曜 18:00–20:00 物理 演習。金曜 17:00–19:00 数学 演習、19:00–21:00 英語 演習。土曜 10:00–11:00 英語 確認テスト、11:00–12:00 数学 確認テスト、12:00–13:00 昼休み、13:00–14:00 物理 確認テスト、14:00–16:00 数学 演習、16:00–18:00 物理 演習、18:00–18:30 面談・翌週の計画。日曜 通塾なし。</desc><g font-family="Hiragino Sans,Yu Gothic,Meiryo,Noto Sans JP,sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="330" height="43" fill="#173e5c" rx="3"/>
+<text x="22.0" y="26.12" font-size="13" fill="white" font-weight="600">時刻</text>
+<text x="67.0" y="27.18" font-size="16" fill="white" font-weight="600">月</text>
+<rect x="44" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="113.0" y="27.18" font-size="16" fill="white" font-weight="600">火</text>
+<rect x="90" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="149.5" y="27.18" font-size="16" fill="white" font-weight="600">水</text>
+<rect x="136" y="56" width="27" height="638" fill="#f2f5f8" rx="0"/>
+<rect x="136" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="186.0" y="27.18" font-size="16" fill="white" font-weight="600">木</text>
+<rect x="163" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="232.0" y="27.18" font-size="16" fill="white" font-weight="600">金</text>
+<rect x="209" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="279.0" y="27.18" font-size="16" fill="white" font-weight="600">土</text>
+<rect x="255" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<text x="316.5" y="27.18" font-size="16" fill="white" font-weight="600">日</text>
+<rect x="303" y="56" width="27" height="638" fill="#f2f5f8" rx="0"/>
+<rect x="303" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<rect x="329" y="56" width="1" height="638" fill="#d1dee6" rx="0"/>
+<rect x="44" y="56" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="60.26" font-size="12" fill="#375469" font-weight="500">10:00</text>
+<rect x="44" y="114" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="118.26" font-size="12" fill="#375469" font-weight="500">11:00</text>
+<rect x="44" y="172" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="176.26" font-size="12" fill="#375469" font-weight="500">12:00</text>
+<rect x="44" y="230" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="234.26" font-size="12" fill="#375469" font-weight="500">13:00</text>
+<rect x="44" y="288" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="292.26" font-size="12" fill="#375469" font-weight="500">14:00</text>
+<rect x="44" y="346" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="350.26" font-size="12" fill="#375469" font-weight="500">15:00</text>
+<rect x="44" y="404" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="408.26" font-size="12" fill="#375469" font-weight="500">16:00</text>
+<rect x="44" y="462" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="466.26" font-size="12" fill="#375469" font-weight="500">17:00</text>
+<rect x="44" y="520" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="524.26" font-size="12" fill="#375469" font-weight="500">18:00</text>
+<rect x="44" y="578" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="582.26" font-size="12" fill="#375469" font-weight="500">19:00</text>
+<rect x="44" y="636" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="640.26" font-size="12" fill="#375469" font-weight="500">20:00</text>
+<rect x="44" y="694" width="286" height="1" fill="#cedce5" rx="0"/>
+<text x="20.0" y="698.26" font-size="12" fill="#375469" font-weight="500">21:00</text>
+<rect x="45" y="521.0" width="44" height="56.0" fill="#194c78" rx="3"/>
+<text x="67.0" y="544.47" font-size="14" fill="#ffffff" font-weight="600">数学</text>
+<text x="67.0" y="563.47" font-size="14" fill="#ffffff" font-weight="600">指導</text>
+<rect x="45" y="579.0" width="44" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="67.0" y="631.47" font-size="14" fill="#105c50" font-weight="600">数学</text>
+<text x="67.0" y="650.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="91" y="521.0" width="44" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="113.0" y="573.47" font-size="14" fill="#105c50" font-weight="600">英語</text>
+<text x="113.0" y="592.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<text x="149.5" y="352.62" font-size="13" fill="#526675" font-weight="600">通</text>
+<text x="149.5" y="370.62" font-size="13" fill="#526675" font-weight="600">塾</text>
+<text x="149.5" y="388.62" font-size="13" fill="#526675" font-weight="600">な</text>
+<text x="149.5" y="406.62" font-size="13" fill="#526675" font-weight="600">し</text>
+<rect x="164" y="521.0" width="44" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="186.0" y="573.47" font-size="14" fill="#105c50" font-weight="600">物理</text>
+<text x="186.0" y="592.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="210" y="463.0" width="44" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="232.0" y="515.47" font-size="14" fill="#105c50" font-weight="600">数学</text>
+<text x="232.0" y="534.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="210" y="579.0" width="44" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="232.0" y="631.47" font-size="14" fill="#105c50" font-weight="600">英語</text>
+<text x="232.0" y="650.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="256" y="57.0" width="46" height="56.0" fill="#ffedda" rx="3"/>
+<text x="279.0" y="80.47" font-size="14" fill="#873e12" font-weight="600">英語</text>
+<text x="279.0" y="99.11" font-size="13" fill="#873e12" font-weight="600">テスト</text>
+<rect x="256" y="115.0" width="46" height="56.0" fill="#ffedda" rx="3"/>
+<text x="279.0" y="138.47" font-size="14" fill="#873e12" font-weight="600">数学</text>
+<text x="279.0" y="157.12" font-size="13" fill="#873e12" font-weight="600">テスト</text>
+<rect x="256" y="173.0" width="46" height="56.0" fill="#f3f5f7" rx="3"/>
+<text x="279.0" y="205.62" font-size="13" fill="#4a5b69" font-weight="600">昼休み</text>
+<rect x="256" y="231.0" width="46" height="56.0" fill="#ffedda" rx="3"/>
+<text x="279.0" y="254.47" font-size="14" fill="#873e12" font-weight="600">物理</text>
+<text x="279.0" y="273.12" font-size="13" fill="#873e12" font-weight="600">テスト</text>
+<rect x="256" y="289.0" width="46" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="279.0" y="341.47" font-size="14" fill="#105c50" font-weight="600">数学</text>
+<text x="279.0" y="360.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="256" y="405.0" width="46" height="114.0" fill="#e2f4ef" rx="3"/>
+<text x="279.0" y="457.47" font-size="14" fill="#105c50" font-weight="600">物理</text>
+<text x="279.0" y="476.47" font-size="14" fill="#105c50" font-weight="600">演習</text>
+<rect x="256" y="521.0" width="46" height="27.0" fill="#eae7f9" rx="3"/>
+<text x="279.0" y="539.47" font-size="14" fill="#4e408a" font-weight="600">面談</text>
+<text x="316.5" y="352.62" font-size="13" fill="#526675" font-weight="600">通</text>
+<text x="316.5" y="370.62" font-size="13" fill="#526675" font-weight="600">塾</text>
+<text x="316.5" y="388.62" font-size="13" fill="#526675" font-weight="600">な</text>
+<text x="316.5" y="406.62" font-size="13" fill="#526675" font-weight="600">し</text>
+</g></svg>

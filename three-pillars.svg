@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 392" font-family="system-ui,sans-serif" text-anchor="middle">
+<title>授業・演習・管理が重なる日進会の指導</title>
+<defs>
+<linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#91c6f2"/></linearGradient>
+<linearGradient id="mint" x1="0" x2="1" y2=".2"><stop stop-color="#dcf8ec"/><stop offset="1" stop-color="#7aceb8"/></linearGradient>
+<linearGradient id="sun" x1="1" x2="0" y2=".2"><stop stop-color="#fff4d3"/><stop offset="1" stop-color="#ffca6c"/></linearGradient>
+<g id="disc"><circle r="121" stroke-width="2.2" fill-opacity=".79"/><circle r="114" fill="none" stroke-opacity=".37" stroke-width="1" stroke-dasharray="2 4"/></g>
+</defs>
+<use xlink:href="#disc" x="230" y="130" stroke="#487eae" fill="url(#sky)"/>
+<use xlink:href="#disc" x="145" y="260" stroke="#328873" fill="url(#mint)"/>
+<use xlink:href="#disc" x="315" y="260" stroke="#bf8a35" fill="url(#sun)"/>
+<g fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(230 47)" stroke="#2a5a8a"><path d="M0-8q-9-6-18-2v22q9-4 18 2 9-6 18-2v-22q-9-4-18 2v22"/></g>
+<g transform="translate(114 226)" stroke="#176750"><path d="m-15 14 3-10 19-19q3-3 6 0l3 3q2 2 0 5L-4 12zM4-12l9 9M-12 4l8 8M3 14h14"/></g>
+<g transform="translate(346 226)" stroke="#895814"><rect x="-15" y="-13" width="30" height="28" rx="3"/><path d="M-15-5h30M-8-17v7M8-17v7M-6 4l4 4 8-8"/></g></g>
+<g font-weight="600" font-size="18"><g fill="#204f7e"><text x="230" y="88">集団授業塾</text><text x="230" y="125" font-size="32" font-weight="750">授業</text></g>
+<g fill="#125e50"><text x="114" y="270">個別指導塾</text><text x="114" y="309" font-size="32" font-weight="750">演習</text></g>
+<g fill="#774611"><text x="346" y="270">管理型塾</text><text x="346" y="309" font-size="32" font-weight="750">管理</text></g></g>
+<g transform="translate(230 210)"><circle r="52" fill="#183951" stroke="#fff" stroke-width="4"/><circle r="45" fill="none" stroke="#9ec5d7"/><path d="M-15-18h30M-15 20h30" stroke="#e7cd89" stroke-width="2"/><text y="9" font-size="24" font-weight="700" fill="#fff">日進会</text></g></svg>
