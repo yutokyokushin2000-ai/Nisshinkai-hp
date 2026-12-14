@@ -1,0 +1,1 @@
+window.NISSHINKAI_FORM = "";
